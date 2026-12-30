@@ -1,0 +1,13 @@
+{
+  "version_code": 20261232,
+  "version_name": "NothingOS5-Port-phoenix-Techynoob-v1.0",
+  "build_date": "30-12-2026",
+  "size_mb": 4187,
+  "changelog": "- SELinux Enforcing with clean vendor_sepolicy allow rules\n- Play Integrity (Basic + Device) & banking app compatibility (PlayIntegrityHook + verifiedbootstate=green)\n- Fixed kswapd0 84% CPU thrashing & app launch hangs\n- Fixed OTA automatic TWRP reboot + OTA download size display",
+  "sha256": "99b40a183b06c20a08e93614aa8cd5b933f180e0831f8c62bf6fafea66ed1bf6",
+  "parts": [
+    "https://github.com/TechyNoob18/NothingOS5-phoenix/releases/download/v1.0/NothingOS5-Port-phoenix-Techynoob-v1.0.zip.part_00",
+    "https://github.com/TechyNoob18/NothingOS5-phoenix/releases/download/v1.0/NothingOS5-Port-phoenix-Techynoob-v1.0.zip.part_01",
+    "https://github.com/TechyNoob18/NothingOS5-phoenix/releases/download/v1.0/NothingOS5-Port-phoenix-Techynoob-v1.0.zip.part_02"
+  ]
+}
