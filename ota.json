@@ -1,0 +1,8 @@
+{
+  "version_code": 20261230,
+  "version_name": "NothingOS5-Port-phoenix-Techynoob-v1.0",
+  "build_date": "30-12-2026",
+  "changelog": "- Initial public Nothing OS 5.0 (Android 17) release for POCO X2 / Redmi K30 4G\n- Kernel 4.14.357-tnb (ThinLTO + EROFS)\n- 120Hz display smoothness + zeroed SystemUI shade blur + tuned VM/kswapd0\n- Leica 5.0 Camera integrated\n- Performance Hub with persistent telemetry, Battery Stats, 120Hz Lock & GitHub OTA Updater",
+  "sha256": "",
+  "parts": []
+}
