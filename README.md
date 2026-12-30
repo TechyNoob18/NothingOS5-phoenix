@@ -87,5 +87,12 @@ Get-FileHash .\NothingOS5-Port-phoenix-Techynoob-v1.0.zip -Algorithm SHA256
 6. Tap **Reboot System**. First boot takes 1–3 minutes.
 
 ### Updating (Dirty Flash / Built-in OTA)
-- **Built-in OTA:** Open **Performance Hub → System Updates (GitHub OTA)**, download the update, and tap **Reboot to Recovery & Install (No Wipe)**. TWRP flashes the update keeping all your data and deletes the OTA zip automatically.
+- **Built-in System OTA:** Open **Performance Hub → System Update (ROM OTA)**, download the update, and tap **Reboot to Recovery & Install (No Wipe)**. TWRP flashes the update keeping all your data and deletes the OTA zip automatically.
+- **Built-in App Update:** Open **Performance Hub → App Update (Hub APK)** to update Performance Hub directly without re-flashing the full ROM.
 - **Manual Dirty Flash:** Boot to TWRP and flash/sideload the new ZIP directly without formatting `/data`, then reboot.
+
+### Optional Root (KernelSU-Next + SUSFS — For Rooted Users Only)
+> **Note:** The ROM ships **unrooted** by default with the stock `4.14.357-tnb` kernel. Only follow these steps if you want root access.
+1. Download the `tnb-kernel-sm6150-ksun-susfs-phoenix-*.zip` AnyKernel3 flashable ZIP and `KernelSU_Next_v1.1.1_12851-release.apk` from the **Releases** page.
+2. Reboot to **TWRP Recovery** and flash `tnb-kernel-sm6150-ksun-susfs-phoenix-*.zip` (no wipe needed).
+3. Reboot to Android and install `KernelSU_Next_v1.1.1_12851-release.apk` to manage root and SUSFS.
