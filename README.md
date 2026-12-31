@@ -13,14 +13,14 @@
 
 ## Features & Highlights
 - **Nothing OS 5.0** UI, launcher, widgets, lock screen customization, and Nothing apps (`Nothing Gallery`, `Weather`, `Sound Recorder`, etc.)
-- **120Hz Display** support with tuned `schedutil` & `SurfaceFlinger` responsiveness
+- **120Hz Display & Dynamic Refresh Rate** support with `libperfmgr` AIDL Power HAL, Double Tap to Wake (DT2W), and tuned `schedutil` & `SurfaceFlinger` responsiveness
 - **Built-in Leica 5.0 Camera** (`MiuiCamera`) adapted for Android 17
 - **Performance Hub** (`TnbPerformance`):
   - Live CPU, GPU & physical 6 GB RAM gauges + persistent background telemetry history (`15M` / `1H` / `ALL`)
   - **Battery Stats** (`mA`, `mV`, `W`, `°C`, `Deep Sleep %`, `Awake %`, Screen-On/Off drain rate & history graph)
   - Kernel Profiles (`Battery`, `Balanced`, `Performance`, `Gaming`), `120Hz Lock`, `Window Blur` & `Animation Scale` controls
   - **Built-in GitHub OTA Updater** (downloads, verifies SHA-256, flashes via TWRP without wiping data, and auto-deletes the OTA zip afterward)
-- **SELinux Enforcing & Play Integrity:** Clean `Enforcing` policy with Play Integrity (`Basic` + `Device`) and banking app compatibility out of the box
+- **SELinux Enforcing:** Clean `Enforcing` SELinux policy out of the box
 - **NFC SKU Gating:** Automatically disables NFC HAL on POCO X2 (`INDIA` / `phoenixin`) while keeping NFC active on Redmi K30 4G (`phoenix`)
 
 ---
