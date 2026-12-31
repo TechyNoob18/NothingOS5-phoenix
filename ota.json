@@ -1,10 +1,10 @@
 {
-  "version_code": 20261233,
+  "version_code": 20261235,
   "version_name": "NothingOS5-Port-phoenix-Techynoob-v1.0",
   "build_date": "31-12-2026",
-  "size_mb": 4188,
-  "changelog": "- SELinux Enforcing with 690+ verified CIL allow rules\n- Play Integrity (Basic + Device) & banking app compatibility (PlayIntegrityHook + verifiedbootstate=green)\n- Fixed kswapd0 84% CPU thrashing & app launch hangs\n- Fixed OTA automatic TWRP reboot + OTA download size display",
-  "sha256": "e06323bd258916d7e35e1240522838cadf1bd987d7441c55ee70d1c715f97b5a",
+  "size_mb": 4185,
+  "changelog": "- LineageOS 24 libperfmgr AIDL Power HAL + DT2W (/sys/devices/virtual/touch/touch_dev/double_tap)\n- Clean thermal, irqbalance & camera overrides (Leica Camera smoothness)\n- Dynamic 120Hz SurfaceFlinger timings + Home rotation lock\n- Disabled native_app_zygote/zygote_next (fixes Chrome/AppZygote freezes)\n- Faster OTA downloads + automatic TWRP recovery reboot",
+  "sha256": "eb31c00610eab43d73001555c2a79ee478f593c7bc070abd228b12e174a8ebfc",
   "parts": [
     "https://github.com/TechyNoob18/NothingOS5-phoenix/releases/download/v1.0/NothingOS5-Port-phoenix-Techynoob-v1.0.zip.part_00",
     "https://github.com/TechyNoob18/NothingOS5-phoenix/releases/download/v1.0/NothingOS5-Port-phoenix-Techynoob-v1.0.zip.part_01",

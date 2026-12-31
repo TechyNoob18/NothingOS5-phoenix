@@ -3,6 +3,6 @@
   "version_name": "Performance Hub v1.0",
   "size_mb": 1,
   "changelog": "- Fixed System Update title status bar overlap\n- Fixed OTA download size display & automatic TWRP reboot\n- Fixed Animation Scale label & Battery Stats accuracy",
-  "sha256": "e6fe279f22e5da7b87773046c9c11c0110c701dfa66dda3b12aa3212fde47348",
+  "sha256": "6b46b41196865e7dea1d5035d5653de1f941b1f065d798cfd55869682921868d",
   "url": "https://github.com/TechyNoob18/NothingOS5-phoenix/releases/download/v1.0/TnbPerformance.apk"
 }
