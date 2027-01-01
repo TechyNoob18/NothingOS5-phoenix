@@ -97,6 +97,6 @@ Get-FileHash .\NothingOS5-Port-phoenix-Techynoob-v1.0.zip -Algorithm SHA256
 
 ### Optional Root (KernelSU-Next — For Rooted Users Only)
 > **Note:** The ROM ships **unrooted** by default with the stock `4.14.357-tnb` kernel. Only follow these steps if you want root access.
-1. Download `tnb-kernel-sm6150-ksun-v3.4.0-phoenix-*.zip` and `KernelSU_Next_v3.4.2_33355-release.apk` from the **Releases** page.
+1. Download `tnb-kernel-sm6150-ksun-v3.4.0-phoenix-*.zip` and `KernelSU_Next_v3.4.0_33294-release.apk` from the **Releases** page.
 2. Reboot to **TWRP Recovery** and flash `tnb-kernel-sm6150-ksun-v3.4.0-phoenix-*.zip` (no wipe needed).
-3. Reboot to Android and install `KernelSU_Next_v3.4.2_33355-release.apk` to manage root.
+3. Reboot to Android and install `KernelSU_Next_v3.4.0_33294-release.apk` to manage root.
