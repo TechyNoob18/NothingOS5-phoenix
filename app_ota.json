@@ -3,6 +3,6 @@
   "version_name": "Performance Hub v1.0",
   "size_mb": 1,
   "changelog": "- Fast 6-stream HTTP Range OTA downloader (4-6x faster)\n- Background ForegroundService downloads (survives tab/app switch)\n- Live notification panel progress with download speed (MB/s)\n- Pause, Resume & Cancel controls for both System OTA & App OTA\n- Upgraded Nothing OS Dot-Matrix progress & telemetry UI",
-  "sha256": "1cf37c9fedc1024b66704023d744a17712f978b6de9d96dcc2a468682a0a4a7e",
+  "sha256": "fe3dbc18ccfe2c5bce92e52f28a297b8174500068137448a6400d8256ccb2adc",
   "url": "https://github.com/TechyNoob18/NothingOS5-phoenix/releases/download/v1.0/TnbPerformance.apk"
 }
