@@ -1,10 +1,10 @@
 {
-  "version_code": 20261236,
+  "version_code": 20261237,
   "version_name": "NothingOS5-Port-phoenix-Techynoob-v1.0",
   "build_date": "01-01-2027",
-  "size_mb": 4184,
-  "changelog": "- Fixed Doze screen-off hang (blank screen / slow wake on power button)\n- Tuned 120Hz SurfaceFlinger frame budget + 1s idle timer (fixes UI, Setup, Camera & charging animation lag)\n- Fixed zygote_next & removed stale perfd client + redundant mi_thermald\n- Fixed DT2W wakeup key mapping & locked Home rotation when Auto-Rotate is off\n- Updated About Phone device name to Nothing Phone 3(a) + verifiedboot green boot props",
-  "sha256": "82f3f31753dc0cfcc2f6b7e9d4aae48ee841705d4ae2bd239bc669bd0e0fe3be",
+  "size_mb": 4180,
+  "changelog": "- Disabled zygote_next (native_app_zygote) to fix Chrome GPU/AppZygote crashes on 4.14 kernel\n- Capped dex2oat app-install/background threads (0-5, 4 threads) to prevent Play Store & Play Protect lag\n- Fixed DT2W (enableForInactiveViewport) & restored Auto-Rotate toggle with Portrait Home lock\n- Updated certified POCO X2 (phoenixin) fingerprint + PlayIntegrityHook\n- Quieted CamX debug logs & tuned 120Hz SurfaceFlinger + Doze screen-off fixes",
+  "sha256": "69560769bf7e30b5324f6cf664eb818886e041a20f452e091a5bd84f646067ff",
   "parts": [
     "https://github.com/TechyNoob18/NothingOS5-phoenix/releases/download/v1.0/NothingOS5-Port-phoenix-Techynoob-v1.0.zip.part_00",
     "https://github.com/TechyNoob18/NothingOS5-phoenix/releases/download/v1.0/NothingOS5-Port-phoenix-Techynoob-v1.0.zip.part_01",
